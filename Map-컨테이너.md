@@ -1,4 +1,4 @@
-# map
+# Map
 [예시코드 바로가기](#예시코드)
 -   key와 value가 pair 객체 형태로 저장
 -   key는 고유한 값이므로 중복이 불가능 /// 중복 key는 multimap에서 가능
