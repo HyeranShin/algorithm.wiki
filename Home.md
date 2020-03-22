@@ -1,3 +1,4 @@
 Welcome to the algorithm wiki!
 
-- [map](map)
+- [Map](Map)
+- [EOF](EOF)
