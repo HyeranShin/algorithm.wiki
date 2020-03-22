@@ -1,4 +1,5 @@
 Welcome to the algorithm wiki!
 
-- [map](map)
-- [eof](eof)
+- [Map](Map)
+- [EOF](EOF)
+- [Sort](Sort)
