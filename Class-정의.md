@@ -6,10 +6,6 @@ public:
     int age;
     string name;
 
-    Member(int _joinOrder, int _age, string _name) {
-        joinOrder = _joinOrder;
-        age = _age;
-        name = _name;
-    }
+    Member(int joinOrder, int age, string name):joinOrder(joinOrderr), age(age), name(name) {}
 };
 ```
