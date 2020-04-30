@@ -9,3 +9,5 @@ Welcome to the algorithm wiki!
 - [Map 컨테이너](Map-컨테이너)
 - [Set 컨테이너](Set-컨테이너)
 - [Stack vs Queue vs Deque](Stack-vs-Queue-vs-Deque)
+
+이항계수: N에 대해 K개를 뽑는 것
