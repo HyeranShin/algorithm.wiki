@@ -11,3 +11,5 @@ Welcome to the algorithm wiki!
 - [Stack vs Queue vs Deque](Stack-vs-Queue-vs-Deque)
 
 이항계수: N에 대해 K개를 뽑는 것
+
+<img width="358" alt="스크린샷 2020-05-01 오전 1 40 14" src="https://user-images.githubusercontent.com/38368820/80736177-b80f3080-8b4c-11ea-9e36-487927f95e4a.png">
